@@ -1,0 +1,13 @@
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\controller\AuthController.java
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\controller\StockController.java
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\model\AlgorithmResult.java
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\model\StockDataPoint.java
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\model\User.java
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\ProfitPulseApplication.java
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\service\algorithm\BruteForceTrading.java
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\service\algorithm\DynamicProgrammingTrading.java
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\service\algorithm\GreedyTrading.java
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\service\algorithm\SlidingWindowTrading.java
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\service\algorithm\TradingAlgorithm.java
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\service\StockService.java
+C:\Users\hemum\OneDrive\Desktop\mahesh\project DAA\src\main\java\com\profitpulse\ai\service\UserService.java
